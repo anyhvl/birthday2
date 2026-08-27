@@ -124,6 +124,12 @@
 
     <!-- ВОСЬМОЙ ЭКРАН -->
     <div class="screen hidden" id="screen8">
+
+        <!-- СЕКРЕТНАЯ КНОПКА -->
+        <button class="secret-button" onclick="showScreen('secretScreen')">
+            не нажимай сюда
+        </button>
+
         <div class="container">
 
             <h2>Если голубь сядет тебе на голову, это уже шапка?</h2>
@@ -138,6 +144,20 @@
 
             <button onclick="showScreen('screen9')">
                 я долбоеб
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- СЕКРЕТНЫЙ ЭКРАН -->
+    <div class="screen hidden" id="secretScreen">
+        <div class="container">
+
+            <h1>ты тупой?</h1>
+
+            <button onclick="showScreen('screen8')">
+                понял
             </button>
 
         </div>
@@ -162,19 +182,17 @@
     <div class="screen hidden" id="screen10">
         <div class="container">
 
-            <h2>чего ты хочешь больше всего?</h2>
+            <h2>ты считаешь себя умным?</h2>
 
-            <button onclick="showScreen('screen11')">
-                любви
-            </button>
+            <div class="smart-buttons">
+                <button id="yesButton">
+                    да
+                </button>
 
-            <button onclick="showScreen('screen12')">
-                счастья
-            </button>
-
-            <button onclick="showScreen('screen13')">
-                денег
-            </button>
+                <button onclick="showScreen('screen11')">
+                    нет
+                </button>
+            </div>
 
         </div>
     </div>
@@ -184,10 +202,10 @@
     <div class="screen hidden" id="screen11">
         <div class="container">
 
-            <h1>подумать лучше</h1>
+            <h1>правильно</h1>
 
-            <button onclick="showScreen('screen10')">
-                назад
+            <button onclick="showScreen('screen12')">
+                дальше
             </button>
 
         </div>
@@ -198,10 +216,18 @@
     <div class="screen hidden" id="screen12">
         <div class="container">
 
-            <h1>подумать в чем счастье</h1>
+            <h2>чего ты хочешь больше всего?</h2>
 
-            <button onclick="showScreen('screen10')">
-                назад
+            <button onclick="showScreen('screen13')">
+                любви
+            </button>
+
+            <button onclick="showScreen('screen14')">
+                счастья
+            </button>
+
+            <button onclick="showScreen('screen15')">
+                денег
             </button>
 
         </div>
@@ -209,13 +235,13 @@
 
 
     <!-- ТРИНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden money-screen" id="screen13">
+    <div class="screen hidden" id="screen13">
         <div class="container">
 
-            <h1>молодец, правильно</h1>
+            <h1>подумать лучше</h1>
 
-            <button onclick="showScreen('screen14')">
-                тупеть до конца
+            <button onclick="showScreen('screen12')">
+                назад
             </button>
 
         </div>
@@ -226,18 +252,10 @@
     <div class="screen hidden" id="screen14">
         <div class="container">
 
-            <h2>Почему у тебя день рождения, если родился ты только один раз?</h2>
+            <h1>подумать в чем счастье</h1>
 
-            <button onclick="showScreen('screen15')">
-                я не знаю
-            </button>
-
-            <button onclick="showScreen('screen15')">
-                наверное потому что так принято
-            </button>
-
-            <button onclick="showScreen('screen15')">
-                спроси у румына
+            <button onclick="showScreen('screen12')">
+                назад
             </button>
 
         </div>
@@ -245,17 +263,57 @@
 
 
     <!-- ПЯТНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen15">
+    <div class="screen hidden money-screen" id="screen15">
         <div class="container">
 
-            <h1>ну допустим...</h1>
+            <h1>молодец, правильно</h1>
+
+            <button onclick="showScreen('screen16')">
+                тупеть до конца
+            </button>
 
         </div>
     </div>
 
 
     <!-- ШЕСТНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden final-screen" id="screen16">
+    <div class="screen hidden" id="screen16">
+        <div class="container">
+
+            <h2>Почему у тебя день рождения, если родился ты только один раз?</h2>
+
+            <button onclick="showScreen('screen17')">
+                я не знаю
+            </button>
+
+            <button onclick="showScreen('screen17')">
+                наверное потому что так принято
+            </button>
+
+            <button onclick="showScreen('screen17')">
+                спроси у румына
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- СЕМНАДЦАТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen17">
+        <div class="container">
+
+            <h1>ну допустим...</h1>
+
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ВОСЕМНАДЦАТЫЙ ЭКРАН -->
+    <div class="screen hidden final-screen" id="screen18">
         <div class="final-content">
 
             <video controls>
@@ -265,7 +323,7 @@
 
             <p class="final-text">
                 с днем рождения хрюндель от неттыхкю.
-        
+         
                 Пусть піська будет километр
                 пусть в ебало не дует ветер
                 и что бі купил ті бабочку в кс
@@ -278,6 +336,7 @@
 
     <!-- ПЕРЕХОДЫ -->
     <script>
+
         function showScreen(screenId) {
 
             // Хрюкаем при каждом нажатии кнопки
@@ -297,9 +356,21 @@
             document.getElementById(screenId).classList.remove('hidden');
 
 
-            // На "ну допустим..." ждём 3 секунды
-            // и автоматически переходим к финальному экрану
-            if (screenId === 'screen15') {
+            // На "ну допустим..." запускаем загрузку
+            // и через 3 секунды переходим к финалу
+            if (screenId === 'screen17') {
+
+                const progress = document.querySelector('.loading-progress');
+
+                // Начинаем загрузку заново
+                progress.style.animation = 'none';
+
+                // Небольшая задержка нужна, чтобы браузер
+                // успел перезапустить анимацию
+                setTimeout(function() {
+                    progress.style.animation = 'loading 3s linear forwards';
+                }, 50);
+
 
                 setTimeout(function() {
 
@@ -307,11 +378,29 @@
                         screen.classList.add('hidden');
                     });
 
-                    document.getElementById('screen16').classList.remove('hidden');
+                    document.getElementById('screen18').classList.remove('hidden');
 
                 }, 3000);
             }
         }
+
+
+        // Убегающая кнопка "да"
+        const yesButton = document.getElementById('yesButton');
+
+        yesButton.addEventListener('mouseenter', function() {
+
+            const maxX = window.innerWidth - yesButton.offsetWidth - 30;
+            const maxY = window.innerHeight - yesButton.offsetHeight - 30;
+
+            const randomX = Math.random() * maxX;
+            const randomY = Math.random() * maxY;
+
+            yesButton.style.position = 'fixed';
+            yesButton.style.left = randomX + 'px';
+            yesButton.style.top = randomY + 'px';
+        });
+
     </script>
 
 </body>
