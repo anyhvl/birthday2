@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ты the birthday</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ЗВУК ХРЮ -->
+    <audio id="hryuSound">
+        <source src="hryu.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- ПЕРВЫЙ ЭКРАН -->
+    <div class="screen" id="screen1">
+        <div class="container">
+            <h1>ты the birthday</h1>
+            <button onclick="showScreen('screen2')">понять</button>
+        </div>
+    </div>
+
+
+    <!-- ВТОРОЙ ЭКРАН -->
+    <div class="screen hidden" id="screen2">
+        <div class="birthday-container">
+
+            <img src="images/photo.jpg" alt="Фото">
+
+            <h2>ну с др, хрюндель, ты опять постарел</h2>
+
+            <button onclick="showScreen('screen3')">
+                узнать, почему тебя поздравляют
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ТРЕТИЙ ЭКРАН -->
+    <div class="screen hidden" id="screen3">
+        <div class="container">
+            <h1>потому что надо</h1>
+
+            <button onclick="showScreen('screen4')">нажми</button>
+        </div>
+    </div>
+
+
+    <!-- ЧЕТВЕРТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen4">
+        <div class="container">
+
+            <h2>какую вещь ты бы сделал, если бы на сутки стал невидимым?</h2>
+
+            <button onclick="showScreen('screen5')">
+                подсматривал бы за зеней в душе
+            </button>
+
+            <button onclick="showScreen('screen5')">
+                подсматривал бы за румыном в петушатнике
+            </button>
+
+            <button onclick="showScreen('screen5')">
+                подсматривал бы за историком в коморке
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ПЯТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen5">
+        <div class="container">
+
+            <h1>ебать ты долбоеб</h1>
+
+            <button onclick="showScreen('screen6')">
+                дальше
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ШЕСТОЙ ЭКРАН -->
+    <div class="screen hidden" id="screen6">
+        <div class="container">
+
+            <h2>Какую максимально нелепую смерть ты считаешь наиболее подходящей для себя?</h2>
+
+            <button onclick="showScreen('screen7')">
+                подавиться бочкой яны
+            </button>
+
+            <button onclick="showScreen('screen7')">
+                окончательно отупеть от роблокса и умереть в одиночестве изгоем
+            </button>
+
+            <button onclick="showScreen('screen7')">
+                решить, что ты бог и перестать пить воду
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- СЕДЬМОЙ ЭКРАН -->
+    <div class="screen hidden" id="screen7">
+        <div class="container">
+
+            <h1>я хз как еще дружу с тобой</h1>
+
+            <button onclick="showScreen('screen8')">
+                следщ
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ВОСЬМОЙ ЭКРАН -->
+    <div class="screen hidden" id="screen8">
+        <div class="container">
+
+            <h2>Если голубь сядет тебе на голову, это уже шапка?</h2>
+
+            <button onclick="showScreen('screen9')">
+                я долбоеб
+            </button>
+
+            <button onclick="showScreen('screen9')">
+                я долбоеб
+            </button>
+
+            <button onclick="showScreen('screen9')">
+                я долбоеб
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ДЕВЯТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen9">
+        <div class="container">
+
+            <h1>я знаю</h1>
+
+            <button onclick="showScreen('screen10')">
+                ну давай дальше
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ДЕСЯТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen10">
+        <div class="container">
+
+            <h2>чего ты хочешь больше всего?</h2>
+
+            <button onclick="showScreen('screen11')">
+                любви
+            </button>
+
+            <button onclick="showScreen('screen12')">
+                счастья
+            </button>
+
+            <button onclick="showScreen('screen13')">
+                денег
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ОДИННАДЦАТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen11">
+        <div class="container">
+
+            <h1>подумать лучше</h1>
+
+            <button onclick="showScreen('screen10')">
+                назад
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ДВЕНАДЦАТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen12">
+        <div class="container">
+
+            <h1>подумать в чем счастье</h1>
+
+            <button onclick="showScreen('screen10')">
+                назад
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ТРИНАДЦАТЫЙ ЭКРАН -->
+    <div class="screen hidden money-screen" id="screen13">
+        <div class="container">
+
+            <h1>молодец, правильно</h1>
+
+            <button onclick="showScreen('screen14')">
+                тупеть до конца
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ЧЕТЫРНАДЦАТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen14">
+        <div class="container">
+
+            <h2>Почему у тебя день рождения, если родился ты только один раз?</h2>
+
+            <button onclick="showScreen('screen15')">
+                я не знаю
+            </button>
+
+            <button onclick="showScreen('screen15')">
+                наверное потому что так принято
+            </button>
+
+            <button onclick="showScreen('screen15')">
+                спроси у румына
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- ПЯТНАДЦАТЫЙ ЭКРАН -->
+    <div class="screen hidden" id="screen15">
+        <div class="container">
+
+            <h1>ну допустим...</h1>
+
+        </div>
+    </div>
+
+
+    <!-- ШЕСТНАДЦАТЫЙ ЭКРАН -->
+    <div class="screen hidden final-screen" id="screen16">
+        <div class="final-content">
+
+            <video controls>
+                <source src="video/video.mp4" type="video/mp4">
+                Твой браузер не поддерживает видео.
+            </video>
+
+            <p class="final-text">
+                с днем рождения хрюндель от неттыхкю.
+        
+                Пусть піська будет километр
+                пусть в ебало не дует ветер
+                и что бі купил ті бабочку в кс
+                і не тревожил тібя стресс
+            </p>
+
+        </div>
+    </div>
+
+
+    <!-- ПЕРЕХОДЫ -->
+    <script>
+        function showScreen(screenId) {
+
+            // Хрюкаем при каждом нажатии кнопки
+            const sound = document.getElementById('hryuSound');
+
+            sound.currentTime = 0;
+            sound.play();
+
+
+            // Прячем все экраны
+            document.querySelectorAll('.screen').forEach(screen => {
+                screen.classList.add('hidden');
+            });
+
+
+            // Показываем нужный экран
+            document.getElementById(screenId).classList.remove('hidden');
+
+
+            // На "ну допустим..." ждём 3 секунды
+            // и автоматически переходим к финальному экрану
+            if (screenId === 'screen15') {
+
+                setTimeout(function() {
+
+                    document.querySelectorAll('.screen').forEach(screen => {
+                        screen.classList.add('hidden');
+                    });
+
+                    document.getElementById('screen16').classList.remove('hidden');
+
+                }, 3000);
+            }
+        }
+    </script>
+
+</body>
+</html>
