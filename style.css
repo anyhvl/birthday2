@@ -13,324 +13,700 @@ body {
 body {
     background: #24112f;
     color: white;
-    font-family: Arial, sans-serif;
+    font-family: "Manrope", Arial, sans-serif;
 }
 
-.screen {
-    width: 100%;
-    height: 100vh;
-    min-height: 700px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
 }
+
+
+/* =========================
+   КНОПКИ
+========================= */
+
+button {
+    appearance: none;
+    -webkit-appearance: none;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: "Manrope", Arial, sans-serif;
+
+    font-size: 20px;
+    font-weight: 500;
+
+    line-height: 1.25;
+
+    padding: 16px 32px;
+
+    color: #ffffff;
+
+    background-color: rgba(55, 42, 65, 0.92);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.25);
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.25s ease;
+}
+
+
+button:hover {
+    background-color: rgba(95, 75, 110, 0.98);
+
+    border-color:
+        rgba(255, 255, 255, 0.55);
+
+    box-shadow:
+        0 14px 35px rgba(0, 0, 0, 0.32),
+        0 0 20px rgba(255, 255, 255, 0.10);
+
+    transform:
+        translateY(-3px);
+}
+
+
+button:active {
+    transform:
+        translateY(0)
+        scale(0.97);
+}
+
+
+/* =========================
+   СКРЫТИЕ
+========================= */
 
 .hidden {
     display: none !important;
 }
 
-.container {
+
+/* =========================
+   ЭКРАНЫ
+========================= */
+
+.screen {
+    position: relative;
+
     width: 100%;
+    height: 100vh;
+
+    min-height: 700px;
+
+    overflow: hidden;
+
     display: flex;
-    flex-direction: column;
+
     justify-content: center;
     align-items: center;
+}
+
+
+/* =========================
+   КОНТЕЙНЕР
+========================= */
+
+.container {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
     text-align: center;
+}
+
+
+/* =========================
+   ЗАГОЛОВКИ
+========================= */
+
+h1,
+h2 {
+    font-family:
+        "Manrope",
+        Arial,
+        sans-serif;
+
+    font-weight: 700;
 }
 
 h1 {
-    margin: 0 0 40px 0;
-    font-size: 80px;
+    margin: 0 0 35px 0;
+
+    font-size: 72px;
+
+    line-height: 1.05;
+
+    letter-spacing: -2px;
+
+    text-shadow:
+        0 5px 25px rgba(0, 0, 0, 0.5);
 }
 
-button {
-    font-size: 25px;
-    padding: 15px 40px;
-    cursor: pointer;
-    border: none;
-    border-radius: 15px;
-    background: white;
-    color: #24112f;
-}
-
-button:hover {
-    transform: scale(1.05);
-}
-
-.birthday-container {
-    width: 100%;
-    height: 100%;
-    padding: 40px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-}
-
-.birthday-container img {
-    display: block;
-    width: 400px;
-    height: 400px;
-    object-fit: cover;
-    border-radius: 20px;
-    margin-bottom: 30px;
-}
-
-.birthday-container h2 {
-    margin: 0 20px 35px 20px;
-    font-size: 35px;
-    line-height: 1.2;
-    max-width: 800px;
-}
-#screen4 .container {
-    gap: 20px;
-}
-
-#screen4 h2 {
-    font-size: 40px;
-    max-width: 1000px;
-    margin: 0 20px 30px;
-}
-
-#screen4 button {
-    width: 600px;
-    max-width: 90%;
-    font-size: 22px;
-}
-#screen6 .container {
-    gap: 20px;
-}
-
-#screen6 h2 {
-    font-size: 40px;
-    max-width: 1000px;
-    margin: 0 20px 30px;
-    text-align: center;
-}
-
-#screen6 button {
-    width: 650px;
-    max-width: 90%;
-    font-size: 22px;
-}
-#screen8 .container,
-#screen10 .container {
-    gap: 20px;
-}
-
-#screen8 h2,
-#screen10 h2 {
-    font-size: 40px;
-    max-width: 1000px;
-    margin: 0 20px 30px;
-    text-align: center;
-}
-
-#screen8 button,
-#screen10 button {
-    width: 500px;
-    max-width: 90%;
-    font-size: 22px;
-}
-
-.money-screen {
-    background-image: url("images/photo2.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-.money-screen .container {
-    background: rgba(0, 0, 0, 0.45);
-    width: 100%;
-    height: 100%;
-}
-
-.money-screen h1 {
-    text-align: center;
-}
-#screen14 .container {
-    gap: 20px;
-}
-
-#screen14 h2 {
-    font-size: 40px;
-    max-width: 1000px;
-    margin: 0 20px 30px;
-    text-align: center;
-}
-
-#screen14 button {
-    width: 600px;
-    max-width: 90%;
-    font-size: 22px;
-}
-
-
-.final-screen {
-    background-image: url("images/final-photo.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-.final-content {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    background: rgba(0, 0, 0, 0.35);
-}
-
-.final-content video {
-    width: 700px;
-    max-width: 80%;
-    max-height: 65vh;
-    border-radius: 20px;
-}
-
-.final-text {
+h2 {
     margin: 0;
-    font-size: 30px;
-    font-weight: bold;
-    text-align: center;
-    max-width: 800px;
 }
+
+
+/* =========================
+   ФОНЫ
+========================= */
+
 #screen1 {
-    background-image: url("images/first.jpg");
+    background-image:
+        url("images/first.jpg");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 #screen3 {
-    background-image: url("images/third.jpg");
+    background-image:
+        url("images/third.jpg");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 #screen4 {
-    background-image: url("images/fourth.jpg");
+    background-image:
+        url("images/fourth.jpg");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 #screen6 {
-    background-image: url("images/sixth.jpg");
+    background-image:
+        url("images/sixth.jpg");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 #screen8 {
-    background-image: url("images/eighth.jpg");
+    background-image:
+        url("images/eighth.jpg");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
 #screen10 {
-    background-image: url("images/tenth.jpg");
+    background-image:
+        url("images/tenth.jpg");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
+
+#screen12 {
+    background-image:
+        url("images/twelth.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* =========================
+   НОВЫЙ ФОН ЭКРАНА 16
+========================= */
+
+#screen16 {
+    background-image:
+        url("images/sixteenth.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* =========================
+   ЗАТЕМНЕНИЕ
+========================= */
+
 #screen1::before,
 #screen3::before,
 #screen4::before,
 #screen6::before,
 #screen8::before,
-#screen10::before {
+#screen10::before,
+#screen12::before,
+#screen16::before {
     content: "";
+
     position: absolute;
+
     inset: 0;
-    background: rgba(0, 0, 0, 0.35);
+
+    z-index: 1;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.20) 0%,
+            rgba(0, 0, 0, 0.45) 55%,
+            rgba(0, 0, 0, 0.70) 100%
+        );
+
+    pointer-events: none;
 }
 
-#screen1 .container,
-#screen3 .container,
+
+/* =========================
+   ЭКРАН 2
+========================= */
+
+.birthday-container {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.birthday-container img {
+    display: block;
+
+    width: 400px;
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    margin-bottom: 30px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.birthday-container h2 {
+    margin:
+        0 20px 35px;
+
+    font-size: 35px;
+
+    line-height: 1.2;
+
+    max-width: 800px;
+}
+
+
+/* =========================
+   КАРТОЧКИ
+========================= */
+
 #screen4 .container,
 #screen6 .container,
 #screen8 .container,
-#screen10 .container {
-    position: relative;
-    z-index: 1;
+#screen10 .container,
+#screen12 .container,
+#screen13 .container,
+#screen14 .container,
+#screen16 .container {
+
+    width: 850px;
+
+    max-width: 85vw;
+
+    padding:
+        55px 70px;
+
+    background:
+        rgba(20, 15, 25, 0.75);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.20);
+
+    border-radius: 28px;
+
+    backdrop-filter:
+        blur(15px);
+
+    -webkit-backdrop-filter:
+        blur(15px);
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.5);
+
+    gap: 18px;
 }
-.screen {
-    position: relative;
-    overflow: hidden;
+
+
+/* =========================
+   ЗАГОЛОВКИ КАРТОЧЕК
+========================= */
+
+#screen4 h2,
+#screen6 h2,
+#screen8 h2,
+#screen10 h2,
+#screen12 h2,
+#screen14 h2,
+#screen16 h2 {
+
+    font-size: 38px;
+
+    line-height: 1.25;
+
+    max-width: 750px;
+
+    margin:
+        0 0 25px 0;
+
+    text-align: center;
 }
-/* СЕКРЕТНАЯ КНОПКА НА 8 ЭКРАНЕ */
+
+
+#screen13 h1 {
+    margin:
+        0 0 25px 0;
+}
+
+
+/* =========================
+   КНОПКИ КАРТОЧЕК
+========================= */
+
+#screen4 button,
+#screen6 button,
+#screen8 button,
+#screen10 button,
+#screen12 button,
+#screen13 button,
+#screen14 button,
+#screen16 button {
+
+    width: 650px;
+
+    max-width: 100%;
+
+    min-height: 60px;
+
+    padding:
+        16px 25px;
+
+    font-size: 20px;
+
+    line-height: 1.25;
+
+    color: #ffffff;
+
+    background-color:
+        rgba(55, 42, 65, 0.92);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.25);
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+#screen4 button:hover,
+#screen6 button:hover,
+#screen8 button:hover,
+#screen10 button:hover,
+#screen12 button:hover,
+#screen13 button:hover,
+#screen14 button:hover,
+#screen16 button:hover {
+
+    background-color:
+        rgba(95, 75, 110, 0.98);
+
+    border-color:
+        rgba(255, 255, 255, 0.55);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.25),
+        0 0 20px rgba(255, 255, 255, 0.10);
+
+    transform:
+        translateY(-3px);
+}
+
+
+#screen4 button:active,
+#screen6 button:active,
+#screen8 button:active,
+#screen10 button:active,
+#screen12 button:active,
+#screen13 button:active,
+#screen14 button:active,
+#screen16 button:active {
+
+    transform:
+        translateY(0)
+        scale(0.97);
+}
+
+
+/* =========================
+   СЕКРЕТНАЯ КНОПКА
+========================= */
 
 .secret-button {
+
     position: absolute;
+
     top: 20px;
     right: 20px;
+
     z-index: 10;
 
-    font-size: 16px;
-    padding: 10px 15px;
+    width: auto !important;
+
+    min-height: auto !important;
+
+    padding:
+        10px 15px !important;
+
+    font-size:
+        16px !important;
 }
 
 
-/* ЭКРАН "ТЫ СЧИТАЕШЬ СЕБЯ УМНЫМ?" */
+/* =========================
+   ЭКРАН 10
+========================= */
 
 #screen10 .container {
-    gap: 20px;
+    gap: 15px;
 }
 
 #screen10 h2 {
     font-size: 40px;
-    max-width: 1000px;
-    margin: 0 20px 30px;
+}
+
+
+#screen10 .smart-buttons {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 60px;
+
+    display: flex;
+
+    flex-direction: row;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 2px;
+}
+
+
+#screen10 .smart-buttons button {
+
+    width: 150px !important;
+
+    min-width: 150px;
+
+    max-width: 150px;
+
+    height: 55px;
+
+    min-height: 55px;
+
+    padding: 10px 15px;
+
+    font-size: 18px;
+
+    flex: 0 0 150px;
+}
+
+
+#yesButton {
+
+    position: relative;
+
+    z-index: 20;
+
+    --move-x: 0px;
+    --move-y: 0px;
+
+    transform:
+        translate(
+            var(--move-x),
+            var(--move-y)
+        );
+
+    transition:
+        transform 0.35s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+#yesButton:hover {
+
+    background-color:
+        rgba(95, 75, 110, 0.98);
+
+    border-color:
+        rgba(255, 255, 255, 0.55);
+
+    box-shadow:
+        0 14px 35px rgba(0, 0, 0, 0.32),
+        0 0 20px rgba(255, 255, 255, 0.10);
+
+    transform:
+        translate(
+            var(--move-x),
+            var(--move-y)
+        );
+}
+
+
+#yesButton.yes-moved {
+
+    transform:
+        translate(
+            var(--move-x),
+            var(--move-y)
+        );
+}
+
+
+/* =========================
+   ЭКРАН 15
+========================= */
+
+.money-screen {
+
+    background-image:
+        url("images/photo2.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
+.money-screen .container {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        rgba(0, 0, 0, 0.45);
+}
+
+.money-screen h1 {
     text-align: center;
 }
 
-.smart-buttons {
-    display: flex;
-    gap: 20px;
-    justify-content: center;
-    align-items: center;
-}
 
-
-/* КНОПКА "ДА" */
-
-#yesButton {
-    position: relative;
-}
-
-
-/* ЗАГРУЗКА НА ЭКРАНЕ "НУ ДОПУСТИМ..." */
+/* =========================
+   ЭКРАН 17
+========================= */
 
 #screen17 .container {
     gap: 30px;
 }
 
 .loading-bar {
+
     width: 600px;
+
     max-width: 80%;
+
     height: 25px;
 
-    border: 3px solid white;
+    border:
+        3px solid white;
+
     border-radius: 20px;
+
     overflow: hidden;
 }
 
 .loading-progress {
+
     width: 0%;
+
     height: 100%;
+
     background: white;
+
     border-radius: 20px;
 }
 
+
+.loading-progress.loading-active {
+
+    animation:
+        loading 3s linear forwards;
+}
+
+
 @keyframes loading {
+
     from {
         width: 0%;
     }
@@ -338,22 +714,312 @@ button:hover {
     to {
         width: 100%;
     }
+
 }
-#screen12 {
-    background-image: url("images/twelth.jpg");
+
+
+/* =========================
+   ФИНАЛ
+========================= */
+
+.final-screen {
+
+    background-image:
+        url("images/final-photo.jpg");
+
     background-size: cover;
+
     background-position: center;
+
     background-repeat: no-repeat;
 }
 
-#screen12::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.35);
+.final-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+
+    padding: 30px;
+
+    background:
+        rgba(0, 0, 0, 0.35);
 }
 
-#screen12 .container {
-    position: relative;
-    z-index: 1;
+.final-content video {
+
+    display: block;
+
+    width: 700px;
+
+    max-width: 80%;
+
+    max-height: 65vh;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.final-text {
+
+    margin: 0;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    text-align: center;
+
+    max-width: 800px;
+
+    text-shadow:
+        0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+
+/* =========================
+   МОБИЛЬНАЯ ВЕРСИЯ
+========================= */
+
+@media (max-width: 900px) {
+
+    .screen {
+        min-height: 100vh;
+    }
+
+
+    h1 {
+        font-size: 52px;
+        letter-spacing: -1px;
+    }
+
+
+    #screen4 .container,
+    #screen6 .container,
+    #screen8 .container,
+    #screen10 .container,
+    #screen12 .container,
+    #screen13 .container,
+    #screen14 .container,
+    #screen16 .container {
+
+        width:
+            calc(100% - 30px);
+
+        max-width: none;
+
+        padding:
+            40px 25px;
+
+        border-radius: 22px;
+    }
+
+
+    #screen4 h2,
+    #screen6 h2,
+    #screen8 h2,
+    #screen10 h2,
+    #screen12 h2,
+    #screen14 h2,
+    #screen16 h2 {
+
+        font-size: 30px;
+    }
+
+
+    #screen13 h1 {
+        font-size: 42px;
+    }
+
+
+    #screen4 button,
+    #screen6 button,
+    #screen8 button,
+    #screen10 button,
+    #screen12 button,
+    #screen13 button,
+    #screen14 button,
+    #screen16 button {
+
+        width: 100%;
+
+        font-size: 18px;
+    }
+
+
+    #screen10 .smart-buttons {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+
+    #screen10 .smart-buttons button {
+
+        width: 130px !important;
+
+        min-width: 130px;
+
+        max-width: 130px;
+
+        height: 50px;
+
+        min-height: 50px;
+
+        flex: 0 0 130px;
+
+        font-size: 17px;
+    }
+
+
+    .birthday-container {
+        padding: 25px;
+    }
+
+
+    .birthday-container img {
+
+        width:
+            min(400px, 80vw);
+
+        height:
+            min(400px, 80vw);
+    }
+
+
+    .birthday-container h2 {
+        font-size: 28px;
+    }
+
+
+    .final-content video {
+
+        width: 95%;
+
+        max-width: 95%;
+
+        max-height: 50vh;
+    }
+
+
+    .final-text {
+
+        font-size: 22px;
+
+        max-width: 90%;
+    }
+
+}
+
+
+/* =========================
+   МАЛЕНЬКИЕ ЭКРАНЫ
+========================= */
+
+@media (max-width: 500px) {
+
+    h1 {
+        font-size: 40px;
+    }
+
+
+    #screen4 h2,
+    #screen6 h2,
+    #screen8 h2,
+    #screen10 h2,
+    #screen12 h2,
+    #screen14 h2,
+    #screen16 h2 {
+
+        font-size: 25px;
+    }
+
+
+    #screen4 .container,
+    #screen6 .container,
+    #screen8 .container,
+    #screen10 .container,
+    #screen12 .container,
+    #screen13 .container,
+    #screen14 .container,
+    #screen16 .container {
+
+        padding:
+            30px 18px;
+    }
+
+
+    #screen13 h1 {
+        font-size: 34px;
+    }
+
+
+    .birthday-container h2 {
+        font-size: 24px;
+    }
+
+
+    .birthday-container button {
+
+        max-width: 95%;
+
+        font-size: 18px;
+    }
+
+
+    .secret-button {
+
+        top: 12px;
+        right: 12px;
+
+        font-size:
+            13px !important;
+    }
+
+
+    .final-text {
+        font-size: 19px;
+    }
+
+
+    #screen10 .smart-buttons {
+        flex-direction: row;
+        gap: 12px;
+    }
+
+
+    #screen10 .smart-buttons button {
+
+        width: 120px !important;
+
+        min-width: 120px;
+
+        max-width: 120px;
+
+        height: 48px;
+
+        min-height: 48px;
+
+        flex: 0 0 120px;
+
+        padding: 8px 12px;
+
+        font-size: 16px;
+    }
+
 }
