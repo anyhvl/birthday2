@@ -1,407 +1,1102 @@
 <!DOCTYPE html>
+
 <html lang="ru">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ты the birthday</title>
-    <link rel="stylesheet" href="style.css">
+
+<meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+>
+
+<title>Ты the birthday</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+>
+
+<link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <!-- ЗВУК ХРЮ -->
-    <audio id="hryuSound">
-        <source src="hryu.mp3" type="audio/mpeg">
-    </audio>
+<audio id="hryuSound" preload="auto">
+    <source src="hryu.mp3" type="audio/mpeg">
+</audio>
 
 
-    <!-- ПЕРВЫЙ ЭКРАН -->
-    <div class="screen" id="screen1">
-        <div class="container">
-            <h1>ты the birthday</h1>
-            <button onclick="showScreen('screen2')">понять</button>
-        </div>
-    </div>
+<!-- ЭКРАН 1 -->
 
+<div class="screen" id="screen1">
 
-    <!-- ВТОРОЙ ЭКРАН -->
-    <div class="screen hidden" id="screen2">
-        <div class="birthday-container">
+    <div class="container">
 
-            <img src="images/photo.jpg" alt="Фото">
+        <h1>ты the birthday</h1>
 
-            <h2>ну с др, хрюндель, ты опять постарел</h2>
-
-            <button onclick="showScreen('screen3')">
-                узнать, почему тебя поздравляют
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- ТРЕТИЙ ЭКРАН -->
-    <div class="screen hidden" id="screen3">
-        <div class="container">
-            <h1>потому что надо</h1>
-
-            <button onclick="showScreen('screen4')">нажми</button>
-        </div>
-    </div>
-
-
-    <!-- ЧЕТВЕРТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen4">
-        <div class="container">
-
-            <h2>какую вещь ты бы сделал, если бы на сутки стал невидимым?</h2>
-
-            <button onclick="showScreen('screen5')">
-                подсматривал бы за зеней в душе
-            </button>
-
-            <button onclick="showScreen('screen5')">
-                подсматривал бы за румыном в петушатнике
-            </button>
-
-            <button onclick="showScreen('screen5')">
-                подсматривал бы за историком в коморке
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- ПЯТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen5">
-        <div class="container">
-
-            <h1>ебать ты долбоеб</h1>
-
-            <button onclick="showScreen('screen6')">
-                дальше
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- ШЕСТОЙ ЭКРАН -->
-    <div class="screen hidden" id="screen6">
-        <div class="container">
-
-            <h2>Какую максимально нелепую смерть ты считаешь наиболее подходящей для себя?</h2>
-
-            <button onclick="showScreen('screen7')">
-                подавиться бочкой яны
-            </button>
-
-            <button onclick="showScreen('screen7')">
-                окончательно отупеть от роблокса и умереть в одиночестве изгоем
-            </button>
-
-            <button onclick="showScreen('screen7')">
-                решить, что ты бог и перестать пить воду
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- СЕДЬМОЙ ЭКРАН -->
-    <div class="screen hidden" id="screen7">
-        <div class="container">
-
-            <h1>я хз как еще дружу с тобой</h1>
-
-            <button onclick="showScreen('screen8')">
-                следщ
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- ВОСЬМОЙ ЭКРАН -->
-    <div class="screen hidden" id="screen8">
-
-        <!-- СЕКРЕТНАЯ КНОПКА -->
-        <button class="secret-button" onclick="showScreen('secretScreen')">
-            не нажимай сюда
+        <button onclick="showScreen('screen2')">
+            понять
         </button>
 
-        <div class="container">
+    </div>
 
-            <h2>Если голубь сядет тебе на голову, это уже шапка?</h2>
+</div>
 
-            <button onclick="showScreen('screen9')">
-                я долбоеб
+
+<!-- ЭКРАН 2 -->
+
+<div class="screen hidden" id="screen2">
+
+    <div class="birthday-container">
+
+        <img
+            src="images/photo.jpg"
+            alt="Фото"
+        >
+
+        <h2>
+            ну с др, хрюндель, ты опять постарел
+        </h2>
+
+        <button onclick="showScreen('screen3')">
+            узнать, почему тебя поздравляют
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 3 -->
+
+<div class="screen hidden" id="screen3">
+
+    <div class="container">
+
+        <h1>потому что надо</h1>
+
+        <button onclick="showScreen('screen4')">
+            нажми
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 4 -->
+
+<div class="screen hidden" id="screen4">
+
+    <div class="container">
+
+        <h2>
+            какую вещь ты бы сделал, если бы на сутки стал невидимым?
+        </h2>
+
+        <button onclick="showScreen('screen5')">
+            подсматривал бы за зеней в душе
+        </button>
+
+        <button onclick="showScreen('screen5')">
+            подсматривал бы за румыном в петушатнике
+        </button>
+
+        <button onclick="showScreen('screen5')">
+            подсматривал бы за историком в коморке
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 5 -->
+
+<div class="screen hidden" id="screen5">
+
+    <div class="container">
+
+        <h1>ебать ты долбоеб</h1>
+
+        <button onclick="showScreen('screen6')">
+            дальше
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 6 -->
+
+<div class="screen hidden" id="screen6">
+
+    <div class="container">
+
+        <h2>
+            Какую максимально нелепую смерть ты считаешь наиболее подходящей для себя?
+        </h2>
+
+        <button onclick="showScreen('screen7')">
+            подавиться бочкой яны
+        </button>
+
+        <button onclick="showScreen('screen7')">
+            окончательно отупеть от роблокса и умереть в одиночестве изгоем
+        </button>
+
+        <button onclick="showScreen('screen7')">
+            решить, что ты бог и перестать пить воду
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 7 -->
+
+<div class="screen hidden" id="screen7">
+
+    <div class="container">
+
+        <h1>я хз как еще дружу с тобой</h1>
+
+        <button onclick="showScreen('screen8')">
+            следщ
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 8 -->
+
+<div class="screen hidden" id="screen8">
+
+    <button
+        class="secret-button"
+        onclick="showScreen('secretScreen')"
+    >
+        не нажимай сюда
+    </button>
+
+    <div class="container">
+
+        <h2>
+            Если голубь сядет тебе на голову, это уже шапка?
+        </h2>
+
+        <button onclick="showScreen('screen9')">
+            да
+        </button>
+
+        <button onclick="showScreen('screen9')">
+            конечно
+        </button>
+
+        <button onclick="showScreen('screen9')">
+            естественно
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- СЕКРЕТНЫЙ ЭКРАН -->
+
+<div class="screen hidden" id="secretScreen">
+
+    <div class="container">
+
+        <h1>Ганна Колота хочет позвать тебя на свидание и нагадала на таро, что ты ее будущий муж</h1>
+
+        <button onclick="showScreen('screen8')">
+            понял
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 9 -->
+
+<div class="screen hidden" id="screen9">
+
+    <div class="container">
+
+        <h1>я знаю</h1>
+
+        <button onclick="showScreen('screen10')">
+            ну давай дальше
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 10 -->
+
+<div class="screen hidden" id="screen10">
+
+    <div class="container">
+
+        <h2>ты считаешь себя умным?</h2>
+
+        <div class="smart-buttons">
+
+            <button
+                id="yesButton"
+                type="button"
+            >
+                да
             </button>
 
-            <button onclick="showScreen('screen9')">
-                я долбоеб
-            </button>
-
-            <button onclick="showScreen('screen9')">
-                я долбоеб
+            <button
+                id="noButton"
+                type="button"
+                onclick="showScreen('screen11')"
+            >
+                нет
             </button>
 
         </div>
+
     </div>
 
+</div>
 
-    <!-- СЕКРЕТНЫЙ ЭКРАН -->
-    <div class="screen hidden" id="secretScreen">
-        <div class="container">
 
-            <h1>ты тупой?</h1>
+<!-- ЭКРАН 11 -->
 
-            <button onclick="showScreen('screen8')">
-                понял
-            </button>
+<div class="screen hidden" id="screen11">
 
+    <div class="container">
+
+        <h1>правильно</h1>
+
+        <button onclick="showScreen('screen12')">
+            дальше
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 12 -->
+
+<div class="screen hidden" id="screen12">
+
+    <div class="container">
+
+        <h2>
+            чего ты хочешь больше всего?
+        </h2>
+
+        <button onclick="showScreen('screen13')">
+            любви
+        </button>
+
+        <button onclick="showScreen('screen14')">
+            счастья
+        </button>
+
+        <button onclick="showScreen('screen15')">
+            денег
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 13 -->
+
+<div class="screen hidden" id="screen13">
+
+    <div class="container">
+
+        <h1>подумать лучше</h1>
+
+        <button onclick="showScreen('screen12')">
+            назад
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 14 -->
+
+<div class="screen hidden" id="screen14">
+
+    <div class="container">
+
+        <h1>подумать в чем счастье</h1>
+
+        <button onclick="showScreen('screen12')">
+            назад
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 15 -->
+
+<div
+    class="screen hidden money-screen"
+    id="screen15"
+>
+
+    <div class="container">
+
+        <h1>молодец, правильно</h1>
+
+        <button onclick="showScreen('screen16')">
+            тупеть до конца
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 16 -->
+
+<div class="screen hidden" id="screen16">
+
+    <div class="container">
+
+        <h2>
+            Почему у тебя день рождения, если родился ты только один раз?
+        </h2>
+
+        <button onclick="showScreen('screen17')">
+            я не знаю
+        </button>
+
+        <button onclick="showScreen('screen17')">
+            наверное потому что так принято
+        </button>
+
+        <button onclick="showScreen('screen17')">
+            спроси у румына
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ЭКРАН 17 -->
+
+<div class="screen hidden" id="screen17">
+
+    <div class="container">
+
+        <h1>ну допустим...</h1>
+
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
         </div>
+
     </div>
 
+</div>
 
-    <!-- ДЕВЯТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen9">
-        <div class="container">
 
-            <h1>я знаю</h1>
+<!-- ЭКРАН 18 -->
 
-            <button onclick="showScreen('screen10')">
-                ну давай дальше
-            </button>
+<div
+    class="screen hidden final-screen"
+    id="screen18"
+>
 
-        </div>
+    <div class="final-content">
+
+        <video
+            controls
+            playsinline
+            preload="metadata"
+        >
+
+            <source
+                src="video/video.mp4"
+                type="video/mp4"
+            >
+
+            Твой браузер не поддерживает видео.
+
+        </video>
+
+        <p class="final-text">
+            с днем рождения хрюндель от неттыхкю.<br>
+            Пусть піська будет километр<br>
+            пусть в ебало не дует ветер<br>
+            и что бі купил ті бабочку в кс<br>
+            і не тревожил тібя стресс
+        </p>
+
     </div>
 
+</div>
 
-    <!-- ДЕСЯТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen10">
-        <div class="container">
 
-            <h2>ты считаешь себя умным?</h2>
+<script>
 
-            <div class="smart-buttons">
-                <button id="yesButton">
-                    да
-                </button>
+    const screens =
+        document.querySelectorAll(".screen");
 
-                <button onclick="showScreen('screen11')">
-                    нет
-                </button>
-            </div>
+    const hryuSound =
+        document.getElementById("hryuSound");
 
-        </div>
-    </div>
+    const yesButton =
+        document.getElementById("yesButton");
 
+    let finalTimer = null;
 
-    <!-- ОДИННАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen11">
-        <div class="container">
 
-            <h1>правильно</h1>
+    /* =========================
+       ПОКАЗ ЭКРАНА
+    ========================= */
 
-            <button onclick="showScreen('screen12')">
-                дальше
-            </button>
+    function showScreen(screenId) {
 
-        </div>
-    </div>
+        if (finalTimer !== null) {
 
+            clearTimeout(finalTimer);
+            finalTimer = null;
 
-    <!-- ДВЕНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen12">
-        <div class="container">
-
-            <h2>чего ты хочешь больше всего?</h2>
-
-            <button onclick="showScreen('screen13')">
-                любви
-            </button>
-
-            <button onclick="showScreen('screen14')">
-                счастья
-            </button>
-
-            <button onclick="showScreen('screen15')">
-                денег
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- ТРИНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen13">
-        <div class="container">
-
-            <h1>подумать лучше</h1>
-
-            <button onclick="showScreen('screen12')">
-                назад
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- ЧЕТЫРНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen14">
-        <div class="container">
-
-            <h1>подумать в чем счастье</h1>
-
-            <button onclick="showScreen('screen12')">
-                назад
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- ПЯТНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden money-screen" id="screen15">
-        <div class="container">
-
-            <h1>молодец, правильно</h1>
-
-            <button onclick="showScreen('screen16')">
-                тупеть до конца
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- ШЕСТНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen16">
-        <div class="container">
-
-            <h2>Почему у тебя день рождения, если родился ты только один раз?</h2>
-
-            <button onclick="showScreen('screen17')">
-                я не знаю
-            </button>
-
-            <button onclick="showScreen('screen17')">
-                наверное потому что так принято
-            </button>
-
-            <button onclick="showScreen('screen17')">
-                спроси у румына
-            </button>
-
-        </div>
-    </div>
-
-
-    <!-- СЕМНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden" id="screen17">
-        <div class="container">
-
-            <h1>ну допустим...</h1>
-
-            <div class="loading-bar">
-                <div class="loading-progress"></div>
-            </div>
-
-        </div>
-    </div>
-
-
-    <!-- ВОСЕМНАДЦАТЫЙ ЭКРАН -->
-    <div class="screen hidden final-screen" id="screen18">
-        <div class="final-content">
-
-            <video controls>
-                <source src="video/video.mp4" type="video/mp4">
-                Твой браузер не поддерживает видео.
-            </video>
-
-            <p class="final-text">
-                с днем рождения хрюндель от неттыхкю.
-         
-                Пусть піська будет километр
-                пусть в ебало не дует ветер
-                и что бі купил ті бабочку в кс
-                і не тревожил тібя стресс
-            </p>
-
-        </div>
-    </div>
-
-
-    <!-- ПЕРЕХОДЫ -->
-    <script>
-
-        function showScreen(screenId) {
-
-            // Хрюкаем при каждом нажатии кнопки
-            const sound = document.getElementById('hryuSound');
-
-            sound.currentTime = 0;
-            sound.play();
-
-
-            // Прячем все экраны
-            document.querySelectorAll('.screen').forEach(screen => {
-                screen.classList.add('hidden');
-            });
-
-
-            // Показываем нужный экран
-            document.getElementById(screenId).classList.remove('hidden');
-
-
-            // На "ну допустим..." запускаем загрузку
-            // и через 3 секунды переходим к финалу
-            if (screenId === 'screen17') {
-
-                const progress = document.querySelector('.loading-progress');
-
-                // Начинаем загрузку заново
-                progress.style.animation = 'none';
-
-                // Небольшая задержка нужна, чтобы браузер
-                // успел перезапустить анимацию
-                setTimeout(function() {
-                    progress.style.animation = 'loading 3s linear forwards';
-                }, 50);
-
-
-                setTimeout(function() {
-
-                    document.querySelectorAll('.screen').forEach(screen => {
-                        screen.classList.add('hidden');
-                    });
-
-                    document.getElementById('screen18').classList.remove('hidden');
-
-                }, 3000);
-            }
         }
 
 
-        // Убегающая кнопка "да"
-        const yesButton = document.getElementById('yesButton');
+        /*
+         * Звук.
+         */
 
-        yesButton.addEventListener('mouseenter', function() {
+        if (hryuSound) {
 
-            const maxX = window.innerWidth - yesButton.offsetWidth - 30;
-            const maxY = window.innerHeight - yesButton.offsetHeight - 30;
+            try {
 
-            const randomX = Math.random() * maxX;
-            const randomY = Math.random() * maxY;
+                hryuSound.currentTime = 0;
 
-            yesButton.style.position = 'fixed';
-            yesButton.style.left = randomX + 'px';
-            yesButton.style.top = randomY + 'px';
+                const promise =
+                    hryuSound.play();
+
+                if (promise) {
+                    promise.catch(() => {});
+                }
+
+            } catch (error) {
+                /* ничего */
+            }
+
+        }
+
+
+        /*
+         * Прячем все экраны.
+         */
+
+        screens.forEach((screen) => {
+            screen.classList.add("hidden");
         });
 
-    </script>
+
+        /*
+         * Показываем нужный.
+         */
+
+        const target =
+            document.getElementById(screenId);
+
+        if (!target) {
+
+            console.error(
+                "Экран не найден:",
+                screenId
+            );
+
+            return;
+        }
+
+        target.classList.remove("hidden");
+
+
+        /*
+         * Экран 17.
+         */
+
+        if (screenId === "screen17") {
+
+            const progress =
+                document.querySelector(
+                    ".loading-progress"
+                );
+
+
+            if (progress) {
+
+                progress.classList.remove("loading-active");
+
+                progress.offsetWidth;
+
+                progress.classList.add("loading-active");
+
+            }
+
+
+            finalTimer = setTimeout(() => {
+
+                screens.forEach((screen) => {
+                    screen.classList.add("hidden");
+                });
+
+
+                const finalScreen =
+                    document.getElementById("screen18");
+
+
+                if (finalScreen) {
+                    finalScreen.classList.remove("hidden");
+                }
+
+
+                finalTimer = null;
+
+            }, 3000);
+
+        }
+
+    }
+
+
+    /* =========================
+       УБЕГАЮЩАЯ "ДА"
+    ========================= */
+
+    if (yesButton) {
+
+        /*
+         * ВАЖНО:
+         * Никакой transition и transform.
+         * Кнопка меняет координаты мгновенно.
+         */
+
+        yesButton.style.transition = "none";
+
+
+        yesButton.addEventListener(
+            "pointerenter",
+            function(event) {
+
+                /*
+                 * Реагируем только на мышь.
+                 */
+
+                if (event.pointerType === "mouse") {
+                    moveYesButton(event.clientX, event.clientY);
+                }
+
+            }
+        );
+
+
+        /*
+         * Для телефонов оставляем
+         * возможность перемещения при касании.
+         */
+
+        yesButton.addEventListener(
+            "touchstart",
+            function(event) {
+
+                event.preventDefault();
+
+                const touch =
+                    event.touches[0];
+
+                if (touch) {
+
+                    moveYesButton(
+                        touch.clientX,
+                        touch.clientY
+                    );
+
+                }
+
+            },
+            {
+                passive: false
+            }
+        );
+
+    }
+
+
+    function moveYesButton(mouseX, mouseY) {
+
+        if (!yesButton) {
+            return;
+        }
+
+
+        /*
+         * Получаем настоящий размер кнопки
+         * ДО перемещения.
+         */
+
+        const rect =
+            yesButton.getBoundingClientRect();
+
+        const width =
+            rect.width;
+
+        const height =
+            rect.height;
+
+
+        /*
+         * Отступ от края экрана.
+         * Кнопка никогда не выйдет
+         * за этот безопасный край.
+         */
+
+        const padding = 16;
+
+
+        /*
+         * Минимальное расстояние от курсора.
+         *
+         * Важно: мы проверяем не только
+         * точку центра, а весь прямоугольник
+         * кнопки, поэтому курсор не сможет
+         * оказаться внутри новой кнопки.
+         */
+
+        const cursorGap = 18;
+
+
+        /*
+         * Размеры доступной области.
+         */
+
+        const maxX =
+            Math.max(
+                padding,
+                window.innerWidth -
+                width -
+                padding
+            );
+
+        const maxY =
+            Math.max(
+                padding,
+                window.innerHeight -
+                height -
+                padding
+            );
+
+
+        /*
+         * Текущая позиция кнопки.
+         */
+
+        const currentX =
+            rect.left;
+
+        const currentY =
+            rect.top;
+
+
+        /*
+         * Направление ОТ курсора.
+         */
+
+        let dx =
+            (currentX + width / 2) -
+            mouseX;
+
+        let dy =
+            (currentY + height / 2) -
+            mouseY;
+
+
+        /*
+         * Если курсор оказался практически
+         * точно в центре, выбираем случайное
+         * направление.
+         */
+
+        if (
+            Math.abs(dx) < 1 &&
+            Math.abs(dy) < 1
+        ) {
+
+            const angle =
+                Math.random() *
+                Math.PI *
+                2;
+
+            dx =
+                Math.cos(angle);
+
+            dy =
+                Math.sin(angle);
+
+        }
+
+
+        /*
+         * Нормализуем направление.
+         */
+
+        const length =
+            Math.sqrt(
+                dx * dx +
+                dy * dy
+            );
+
+        dx /= length;
+        dy /= length;
+
+
+        /*
+         * Насколько кнопка убегает.
+         *
+         * Достаточно близко, чтобы не
+         * улетать через пол-экрана.
+         */
+
+        const moveDistance = 135;
+
+
+        /*
+         * Несколько вариантов направления.
+         *
+         * Это помогает не застревать
+         * у края экрана.
+         */
+
+        const angles = [
+
+            0,
+
+            Math.PI / 6,
+
+            -Math.PI / 6,
+
+            Math.PI / 3,
+
+            -Math.PI / 3,
+
+            Math.PI / 2,
+
+            -Math.PI / 2
+
+        ];
+
+
+        let newX = null;
+        let newY = null;
+
+
+        /*
+         * Сначала пытаемся убежать
+         * прямо от курсора.
+         */
+
+        for (let i = 0; i < angles.length; i++) {
+
+            const angle =
+                Math.atan2(dy, dx) +
+                angles[i];
+
+            const candidateX =
+                currentX +
+                Math.cos(angle) *
+                moveDistance;
+
+            const candidateY =
+                currentY +
+                Math.sin(angle) *
+                moveDistance;
+
+
+            /*
+             * Ограничиваем кнопку
+             * границами viewport.
+             */
+
+            const boundedX =
+                Math.max(
+                    padding,
+                    Math.min(
+                        maxX,
+                        candidateX
+                    )
+                );
+
+            const boundedY =
+                Math.max(
+                    padding,
+                    Math.min(
+                        maxY,
+                        candidateY
+                    )
+                );
+
+
+            /*
+             * Проверяем расстояние от курсора
+             * до ближайшей точки прямоугольника.
+             *
+             * Это главная защита от ситуации,
+             * когда кнопка после перемещения
+             * всё ещё оказывается под курсором.
+             */
+
+            const closestX =
+                Math.max(
+                    boundedX,
+                    Math.min(
+                        mouseX,
+                        boundedX + width
+                    )
+                );
+
+            const closestY =
+                Math.max(
+                    boundedY,
+                    Math.min(
+                        mouseY,
+                        boundedY + height
+                    )
+                );
+
+
+            const distanceX =
+                mouseX - closestX;
+
+            const distanceY =
+                mouseY - closestY;
+
+
+            const distance =
+                Math.sqrt(
+                    distanceX * distanceX +
+                    distanceY * distanceY
+                );
+
+
+            if (distance >= cursorGap) {
+
+                newX =
+                    boundedX;
+
+                newY =
+                    boundedY;
+
+                break;
+
+            }
+
+        }
+
+
+        /*
+         * Если ни один вариант не подошёл,
+         * ищем безопасную случайную позицию.
+         */
+
+        if (
+            newX === null ||
+            newY === null
+        ) {
+
+            for (
+                let attempt = 0;
+                attempt < 100;
+                attempt++
+            ) {
+
+                const candidateX =
+                    padding +
+                    Math.random() *
+                    Math.max(
+                        1,
+                        maxX - padding
+                    );
+
+                const candidateY =
+                    padding +
+                    Math.random() *
+                    Math.max(
+                        1,
+                        maxY - padding
+                    );
+
+
+                const closestX =
+                    Math.max(
+                        candidateX,
+                        Math.min(
+                            mouseX,
+                            candidateX + width
+                        )
+                    );
+
+                const closestY =
+                    Math.max(
+                        candidateY,
+                        Math.min(
+                            mouseY,
+                            candidateY + height
+                        )
+                    );
+
+
+                const distanceX =
+                    mouseX - closestX;
+
+                const distanceY =
+                    mouseY - closestY;
+
+
+                const distance =
+                    Math.sqrt(
+                        distanceX * distanceX +
+                        distanceY * distanceY
+                    );
+
+
+                if (distance >= cursorGap) {
+
+                    newX =
+                        candidateX;
+
+                    newY =
+                        candidateY;
+
+                    break;
+
+                }
+
+            }
+
+        }
+
+
+        /*
+         * Последняя страховка.
+         *
+         * Даже если окно очень маленькое,
+         * кнопка всё равно остаётся
+         * внутри viewport.
+         */
+
+        if (
+            newX === null ||
+            newY === null
+        ) {
+
+            newX =
+                Math.max(
+                    padding,
+                    Math.min(
+                        maxX,
+                        mouseX < window.innerWidth / 2
+                            ? window.innerWidth - width - padding
+                            : padding
+                    )
+                );
+
+            newY =
+                Math.max(
+                    padding,
+                    Math.min(
+                        maxY,
+                        mouseY < window.innerHeight / 2
+                            ? window.innerHeight - height - padding
+                            : padding
+                    )
+                );
+
+        }
+
+
+        /*
+         * КЛЮЧЕВОЙ МОМЕНТ:
+         *
+         * position: fixed + left/top
+         * перемещает кнопку СРАЗУ.
+         *
+         * transform больше вообще
+         * не используется.
+         */
+
+        yesButton.style.position = "fixed";
+
+        yesButton.style.left =
+            `${newX}px`;
+
+        yesButton.style.top =
+            `${newY}px`;
+
+        yesButton.style.transform =
+            "none";
+
+        yesButton.style.transition =
+            "none";
+
+    }
+
+
+    /* =========================
+       ВИДЕО
+    ========================= */
+
+    const finalVideo =
+        document.querySelector(
+            "#screen18 video"
+        );
+
+
+    if (finalVideo) {
+
+        finalVideo.addEventListener(
+            "error",
+            () => {
+
+                console.warn(
+                    "Не удалось загрузить video/video.mp4"
+                );
+
+            }
+        );
+
+    }
+
+</script>
 
 </body>
+
 </html>
